@@ -5,6 +5,8 @@ Inject IMediator
             services.AddScoped<IMediator, Mediator>();
 ´´´
 
+Using
+
 ´´´charp
     [ApiController]
     [Route("[controller]")]
