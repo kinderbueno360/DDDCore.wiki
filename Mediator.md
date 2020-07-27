@@ -7,7 +7,7 @@ Inject IMediator
 
 Using
 
-´´´charp
+´´´csharp
     [ApiController]
     [Route("[controller]")]
     public class PaymentController : ControllerBase
