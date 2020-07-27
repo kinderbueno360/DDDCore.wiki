@@ -1,13 +1,13 @@
 Inject IMediator
 
-´´´csharp
+```csharp
             // Inject Mediator
             services.AddScoped<IMediator, Mediator>();
-´´´
+```
 
 Using
 
-´´´csharp
+```csharp
     [ApiController]
     [Route("[controller]")]
     public class PaymentController : ControllerBase
@@ -19,4 +19,4 @@ Using
             _mediator = mediator;
         }
     }
-´´´
+```
