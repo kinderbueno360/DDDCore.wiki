@@ -54,4 +54,5 @@ ProcessCardPaymentCommandHandler.cs
 If you want to understand how to create EventHandler like PaymentCreatedEventHandler or the event PaymentCreated to use in Mediator Raise, please go to the Event and EventHandler documentation page to see this information there.
 
 [Event Documentation Page](https://github.com/kinderbueno360/DDDCore/wiki/Event)
+
 [EventHandler Documentation Page](https://github.com/kinderbueno360/DDDCore/wiki/Event-Handler)
